@@ -1,0 +1,187 @@
+@import url("https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap");
+
+:root {
+  --Teal-500: hsl(179, 62%, 43%);
+  --Green-400: hsl(71, 73%, 54%);
+  --Teal-100: hsl(204, 43%, 93%);
+  --Gray-500: hsl(218, 22%, 67%);
+  --Weight-400: 400;
+  --Weight-700: 700;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--Teal-100);
+  display: flex;
+  min-height: 100svh;
+  align-items: center;
+  justify-content: center;
+  font-family: "Karla", sans-serif;
+}
+
+main {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  border-radius: 0.625rem;
+  width: 55%;
+}
+
+.invitation {
+  grid-column: 1/3;
+  grid-row: 1/2;
+  background-color: white;
+  border-radius: 0.625rem 0.625rem 0 0;
+  padding: 3rem;
+}
+
+.inv-header {
+  color: var(--Teal-500);
+  font-weight: var(--Weight-700);
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.refund {
+  color: var(--Green-400);
+  font-weight: var(--Weight-700);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.description {
+  color: var(--Gray-500);
+  font-size: 1.2rem;
+  font-weight: var(--Weight-400);
+  line-height: 160%;
+  margin-bottom: 0.5rem;
+}
+
+.subscription {
+  background-color: var(--Teal-500);
+  padding: 3rem;
+  border-radius: 0 0 0 0.625rem;
+}
+
+.type {
+  color: white;
+  font-weight: var(--Weight-700);
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.price {
+  color: white;
+  font-size: 2rem;
+  font-weight: var(--Weight-700);
+  margin-bottom: 0.5rem;
+  position: relative;
+}
+
+span {
+  color: var(--Teal-100);
+  font-weight: var(--Weight-400);
+  font-size: 1rem;
+  position: absolute;
+  top: 50%;
+  left: 4.5rem;
+  transform: translate(0, -50%);
+}
+
+.privilege {
+  color: white;
+  font-size: 1rem;
+  margin-bottom: 2rem;
+}
+
+.btn {
+  width: 100%;
+  background-color: var(--Green-400);
+  color: white;
+  border: none;
+  border-radius: 0.625rem;
+  padding: 1rem;
+  font-size: 1.2rem;
+  box-shadow: 1px 1px 1rem rgba(0, 0, 0, 0.2);
+}
+
+.why-us {
+  background-color: hsl(179, 49%, 52%);
+  padding: 3rem;
+  border-radius: 0 0 0.625rem 0;
+}
+
+.why-us-header {
+  color: white;
+  font-weight: var(--Weight-700);
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  color: var(--Teal-100);
+  font-weight: var(--Weight-400);
+  margin-bottom: 0.2rem;
+  font-size: 1rem;
+}
+
+@media (max-width: 375px) {
+  main {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    margin-top: 4rem;
+    margin-bottom: 4rem;
+  }
+
+  .invitation {
+    border-radius: 0.625rem 0.625rem 0 0;
+    padding: 2rem;
+  }
+
+  .inv-header {
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .refund {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .description {
+    font-size: 0.85rem;
+  }
+
+  .subscription {
+    padding: 2rem;
+    border-radius: 0;
+  }
+
+  .type {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+
+  .btn {
+    font-size: 1.1rem;
+  }
+
+  .why-us {
+    padding: 2rem;
+    border-radius: 0 0 0.625rem 0.625rem;
+  }
+
+  .why-us-header {
+    font-size: 1.2rem;
+  }
+}
